@@ -1,0 +1,208 @@
+{
+  "metadata": {
+    "project": "Distributed Food Quality & Cold-Chain Anomaly Detection System",
+    "author": "Shreyas S V",
+    "algorithm": "Gaussian Naive Bayes (pyspark.ml.classification.NaiveBayes)",
+    "seed": 42,
+    "raw_path": "C:\\Users\\Hi\\Downloads\\BDT\\food-anomaly-bigdata\\data_lake\\raw",
+    "model_path": "C:\\Users\\Hi\\Downloads\\BDT\\food-anomaly-bigdata\\artifacts\\models\\nb_model",
+    "serving_params_path": "C:\\Users\\Hi\\Downloads\\BDT\\food-anomaly-bigdata\\artifacts\\models\\nb_serving_params.json",
+    "generated_at_utc": "2026-12-01T04:42:24.872480+00:00"
+  },
+  "data_summary": {
+    "raw_rows": 1010000,
+    "clean_rows": 1001971,
+    "dropped_corrupt_rows": 8029,
+    "class_balancing": {
+      "train_before_normal": 758628,
+      "train_before_anomaly": 42416,
+      "undersample_fraction": 0.055911,
+      "train_after_normal": 42596,
+      "train_after_anomaly": 42416
+    }
+  },
+  "kpis": {
+    "total_batches": 1001971,
+    "normal_batches": 948959,
+    "anomaly_batches": 53012,
+    "anomaly_percentage": 5.29,
+    "avg_temp_c": 3.43,
+    "avg_humidity_pct": 78.08,
+    "avg_ph_level": 6.05,
+    "avg_co2_ppm": 470.7,
+    "avg_transit_hours": 10.01
+  },
+  "evaluation": {
+    "precision": 0.9961,
+    "recall": 0.9998,
+    "f1_score": 0.998,
+    "accuracy": 0.9998,
+    "specificity": 0.9998,
+    "auc_pr": 1.0,
+    "auc_roc": 1.0,
+    "test_rows": 200927,
+    "confusion_matrix": {
+      "tn": 190290,
+      "fp": 41,
+      "fn": 2,
+      "tp": 10594,
+      "matrix": [
+        [
+          190290,
+          41
+        ],
+        [
+          2,
+          10594
+        ]
+      ]
+    }
+  },
+  "supplier_breakdown": [
+    {
+      "supplier_id": "SUP_03",
+      "total_batches": 100388,
+      "anomaly_batches": 11014,
+      "anomaly_rate_pct": 10.97,
+      "avg_temp_c": 3.79,
+      "avg_ph_level": 5.95,
+      "avg_co2_ppm": 493.1
+    },
+    {
+      "supplier_id": "SUP_07",
+      "total_batches": 100114,
+      "anomaly_batches": 9984,
+      "anomaly_rate_pct": 9.97,
+      "avg_temp_c": 3.72,
+      "avg_ph_level": 5.97,
+      "avg_co2_ppm": 489.3
+    },
+    {
+      "supplier_id": "SUP_09",
+      "total_batches": 100127,
+      "anomaly_batches": 8184,
+      "anomaly_rate_pct": 8.17,
+      "avg_temp_c": 3.61,
+      "avg_ph_level": 6.0,
+      "avg_co2_ppm": 481.8
+    },
+    {
+      "supplier_id": "SUP_02",
+      "total_batches": 99753,
+      "anomaly_batches": 3829,
+      "anomaly_rate_pct": 3.84,
+      "avg_temp_c": 3.34,
+      "avg_ph_level": 6.08,
+      "avg_co2_ppm": 464.6
+    },
+    {
+      "supplier_id": "SUP_06",
+      "total_batches": 100165,
+      "anomaly_batches": 3818,
+      "anomaly_rate_pct": 3.81,
+      "avg_temp_c": 3.34,
+      "avg_ph_level": 6.08,
+      "avg_co2_ppm": 465.0
+    },
+    {
+      "supplier_id": "SUP_08",
+      "total_batches": 100007,
+      "anomaly_batches": 3706,
+      "anomaly_rate_pct": 3.71,
+      "avg_temp_c": 3.34,
+      "avg_ph_level": 6.08,
+      "avg_co2_ppm": 464.4
+    },
+    {
+      "supplier_id": "SUP_10",
+      "total_batches": 100222,
+      "anomaly_batches": 3684,
+      "anomaly_rate_pct": 3.68,
+      "avg_temp_c": 3.33,
+      "avg_ph_level": 6.08,
+      "avg_co2_ppm": 464.5
+    },
+    {
+      "supplier_id": "SUP_04",
+      "total_batches": 100569,
+      "anomaly_batches": 3685,
+      "anomaly_rate_pct": 3.66,
+      "avg_temp_c": 3.33,
+      "avg_ph_level": 6.08,
+      "avg_co2_ppm": 464.5
+    },
+    {
+      "supplier_id": "SUP_01",
+      "total_batches": 100425,
+      "anomaly_batches": 2556,
+      "anomaly_rate_pct": 2.55,
+      "avg_temp_c": 3.26,
+      "avg_ph_level": 6.1,
+      "avg_co2_ppm": 460.3
+    },
+    {
+      "supplier_id": "SUP_05",
+      "total_batches": 100201,
+      "anomaly_batches": 2552,
+      "anomaly_rate_pct": 2.55,
+      "avg_temp_c": 3.26,
+      "avg_ph_level": 6.1,
+      "avg_co2_ppm": 459.8
+    }
+  ],
+  "facility_breakdown": [
+    {
+      "facility_id": "PLANT_A",
+      "total_batches": 200448,
+      "anomaly_batches": 10416,
+      "anomaly_rate_pct": 5.2,
+      "avg_temp_c": 3.43,
+      "avg_humidity_pct": 78.07
+    },
+    {
+      "facility_id": "PLANT_B",
+      "total_batches": 200913,
+      "anomaly_batches": 10285,
+      "anomaly_rate_pct": 5.12,
+      "avg_temp_c": 3.42,
+      "avg_humidity_pct": 78.06
+    },
+    {
+      "facility_id": "PLANT_C",
+      "total_batches": 200371,
+      "anomaly_batches": 11790,
+      "anomaly_rate_pct": 5.88,
+      "avg_temp_c": 3.47,
+      "avg_humidity_pct": 78.14
+    },
+    {
+      "facility_id": "PLANT_D",
+      "total_batches": 199791,
+      "anomaly_batches": 10274,
+      "anomaly_rate_pct": 5.14,
+      "avg_temp_c": 3.42,
+      "avg_humidity_pct": 78.05
+    },
+    {
+      "facility_id": "PLANT_E",
+      "total_batches": 200448,
+      "anomaly_batches": 10247,
+      "anomaly_rate_pct": 5.11,
+      "avg_temp_c": 3.42,
+      "avg_humidity_pct": 78.05
+    }
+  ],
+  "pipeline_timing": {
+    "ingest_etl_sec": 20.79,
+    "aggregations_sec": 5.97,
+    "split_undersample_train_sec": 9.76,
+    "evaluation_sec": 12.2,
+    "save_sec": 3.48,
+    "total_elapsed_sec": 52.2
+  },
+  "artifact_paths": {
+    "json": "C:\\Users\\Hi\\Downloads\\BDT\\food-anomaly-bigdata\\artifacts\\metrics\\evaluation_metrics.json",
+    "metrics_parquet": "C:\\Users\\Hi\\Downloads\\BDT\\food-anomaly-bigdata\\artifacts\\metrics\\evaluation_metrics.parquet",
+    "supplier_parquet": "C:\\Users\\Hi\\Downloads\\BDT\\food-anomaly-bigdata\\artifacts\\metrics\\supplier_breakdown.parquet"
+  }
+}

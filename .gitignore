@@ -1,0 +1,18 @@
+# Generated 1M+ row data lake (regenerate via python data/generate_data.py)
+data_lake/
+
+# Local Hadoop/Ivy cache
+.cache/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
